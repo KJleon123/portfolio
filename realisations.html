@@ -5,14 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Réalisations-Leon_Dev</title>
 <meta name="description" content="Découvrez les projets réalisés et livrés par Kadio Leon : sites web, logiciels d'automatisation et plus.">
-<link rel="icon" href="images/favicone.png">
+<link rel="icon" type="image/png" href="images/favicon-leon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="nav">
   <div class="container">
-    <a href="index.html" class="nav-logo"><img src="images/logo.png" alt="Leon Dev"></a>
+    <a href="index.html" class="nav-logo"><img src="images/logo-leon.png" alt="LEON"></a>
     <nav class="nav-links">
       <a href="index.html" data-page="index.html">Accueil</a>
       <a href="realisations.html" data-page="realisations.html">Réalisations</a>
@@ -28,269 +29,201 @@
     <div class="container">
       <span class="eyebrow">Mon travail</span>
       <h1>Réalisations</h1>
-      <p>Un aperçu des projets que j'ai construit et livrés.</p>
+      <p>Un aperçu de quelques projets sur lesquels j'ai travaillé et collaboré, livrés à mes clients.</p>
     </div>
   </section>
 
-  <!-- PROJETS RÉALISÉS -->
-  <section class="section">
+  <!-- 01 — PROJETS RÉALISÉS ET LIVRÉS -->
+  <section class="section" style="padding-top:0;">
     <div class="container">
       <div class="node-divider"><span class="dot"></span><div class="line"></div></div>
       <div class="section-head reveal">
-        <span class="eyebrow">01 — Projets réalisés</span>
-        <h2>Quelque projets construit</h2>
+        <span class="eyebrow">Portfolio</span>
+        <h2>Projets réalisés et livrés</h2>
+        <p>Cliquez sur « Voir le projet » pour découvrir chaque réalisation en ligne.</p>
       </div>
 
       <div class="project-grid">
 
         <article class="project-card reveal">
-          <div class="project-thumb"><img src="images/abscence.png" alt="Logiciel d'envoi d'emails automatique"></div>
-          <div class="project-body">
-            <h3>Logiciel de gestion des heures d'absence — Instituts et universités</h3>
-            <p>Dans la plupart des établissements, les éducateurs suivent encore les heures d'absence sur Excel : classeurs multipliés, saisie répétitive, erreurs de calcul et aucune vue d'ensemble. Ce logiciel Windows remplace tous ces fichiers par un outil unique : l'éducateur saisit le total des heures du mois, le logiciel calcule automatiquement les heures justifiées et non justifiées, les cumuls par étudiant et par filière, et génère les rapports PDF prêts à imprimer.</p><hr><br>
-            <u><h4>Technologies</h4></u><p>Python  • HTML  • CSS  • JavaScript  • SQLite  • Inno Setup </p>
-            <span class="project-status">Terminé</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-thumb"><img src="images/kenteo.png" alt="Logiciel d'envoi d'emails automatique"></div>
+          <div class="project-thumb shot"><img src="images/projets/kenteo-app.jpg" alt="Kentéo : Logiciel ivoirien qui crée automatiquement les emplois du temps des collèges, lycées, instituts et universités." loading="lazy"></div>
           <div class="project-body">
             <h3>Kentéo : Logiciel ivoirien qui crée automatiquement les emplois du temps des collèges, lycées, instituts et universités.</h3>
-            <p>Chaque rentrée, les censeurs , directeurs passent des semaines à monter les emplois du temps à la main. Il faut gérer les conflits d'enseignants, les vacataires et les volumes horaires. Kentéo fait ce travail en quelques secondes : plusieurs classes générées sans aucun conflit en quelques  secondes. Il fonctionne 100 % hors ligne, produit des PDF professionnel  prêts à imprimer et calcule la charge horaire qui sert de preuve pour le paiement des enseignants.</p><hr><br>
-            <u><h4>Technologies</h4></u><p>Python  • HTML  • CSS  • JavaScript   • Google OR-Tools (CP-SAT) • pytest • licence par signature cryptographique • SQLite  • Inno Setup </p>
-            <span class="project-status">Terminé</span>
+            <p>Génère en quelques secondes les emplois du temps de plusieurs classes, sans aucun conflit d'enseignants. 100 % hors ligne, avec PDF prêts à imprimer et calcul de la charge horaire.</p>
+            <div class="project-tech"><span class="project-tech-label">Technologies</span><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Google OR-Tools (CP-SAT)</span><span>pytest</span><span>Licence par signature cryptographique</span><span>SQLite</span><span>Inno Setup</span></div>
+            <div class="project-foot">
+              <span class="project-status">Terminé</span>
+              
+            </div>
           </div>
         </article>
 
         <article class="project-card reveal">
-          <div class="project-thumb"><img src="images/logiciel_auto.png" alt="Logiciel d'envoi d'emails automatique"></div>
+          <a href="https://solution-tech.site" target="_blank" rel="noopener" class="project-thumb shot" aria-label="Site vitrine — Prestation de services informatiques"><img src="images/projets/solution-tech.jpg" alt="Site vitrine — Prestation de services informatiques" loading="lazy"></a>
+          <div class="project-body">
+            <span class="project-tag">Site vitrine</span>
+            <h3>Site vitrine — Prestation de services informatiques</h3>
+            <p>Site vitrine professionnel pour une entreprise indépendante de services informatiques et digitaux.</p>
+            <div class="project-tech"><span class="project-tech-label">Technologies</span><span>JavaScript</span><span>HTML/CSS</span><span>Vercel</span><span>LWS</span></div>
+            <div class="project-foot">
+              <span class="project-status delivered">Livré</span>
+              <a href="https://solution-tech.site" target="_blank" rel="noopener" class="project-btn">Voir le projet <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <a href="https://shalom-services.vercel.app/" target="_blank" rel="noopener" class="project-thumb shot" aria-label="Site vitrine — Prestation de services pour pressing"><img src="images/projets/pressing-shalom.jpg" alt="Site vitrine — Prestation de services pour pressing" loading="lazy"></a>
+          <div class="project-body">
+            <span class="project-tag">Site vitrine</span>
+            <h3>Site vitrine — Prestation de services pour pressing</h3>
+            <p>Site vitrine professionnel réalisé pour un pressing à Grand-Bassam.</p>
+            <div class="project-tech"><span class="project-tech-label">Technologies</span><span>JavaScript</span><span>HTML/CSS</span><span>Vercel</span></div>
+            <div class="project-foot">
+              <span class="project-status delivered">Livré</span>
+              <a href="https://shalom-services.vercel.app/" target="_blank" rel="noopener" class="project-btn">Voir le projet <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <a href="https://businessse-dashboard.vercel.app/demo/business-dashboard" target="_blank" rel="noopener" class="project-thumb shot" aria-label="Business Dashboard — Gestion financière"><img src="images/projets/business-dashboard.jpg" alt="Business Dashboard — Gestion financière" loading="lazy"></a>
+          <div class="project-body">
+            <span class="project-tag">Application web</span>
+            <h3>Business Dashboard — Gestion financière</h3>
+            <p>Tableau de bord pour suivre ses revenus, dépenses et bénéfices en un seul endroit, et piloter son activité avec des chiffres clairs.</p>
+            <div class="project-tech"><span class="project-tech-label">Technologies</span><span>JavaScript</span><span>HTML/CSS</span><span>Python</span><span>MySQL</span><span>Flask</span><span>Vercel</span></div>
+            <div class="project-foot">
+              <span class="project-status delivered">Livré</span>
+              <a href="https://businessse-dashboard.vercel.app/demo/business-dashboard" target="_blank" rel="noopener" class="project-btn">Voir la démo du projet <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <a href="https://chat-bot-leleon.vercel.app/" target="_blank" rel="noopener" class="project-thumb shot" aria-label="LELEON — Assistant IA"><img src="images/chatbot.PNG" alt="LELEON — Assistant IA" loading="lazy"></a>
+          <div class="project-body">
+            <span class="project-tag">Agent IA</span>
+            <h3>LELEON — Assistant IA</h3>
+            <p>Un chatbot IA capable de répondre aux questions des visiteurs, présenter mes services, collecter les demandes de devis et enregistrer automatiquement les prospects dans Google Sheets.</p>
+            <div class="project-tech"><span class="project-tech-label">Technologies</span><span>Python</span><span>Flask</span><span>Claude API</span><span>Google Sheets</span><span>JavaScript</span><span>HTML/CSS</span><span>Vercel</span><span>Render</span></div>
+            <div class="project-foot">
+              <span class="project-status delivered">Livré</span>
+              <a href="https://chat-bot-leleon.vercel.app/" target="_blank" rel="noopener" class="project-btn">Voir la démo du chatbot <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-thumb"><img src="images/PPG_logo.png" alt="Company profile — PRO PERFORMANCE GROUP (PPG)" loading="lazy"></div>
+          <div class="project-body">
+            <span class="project-tag">Design graphique</span>
+            <h3>Company profile — PRO PERFORMANCE GROUP (PPG)</h3>
+            <p>Profil d'entreprise haut standing de plus de 20 pages pour une société immobilière, destiné à ses clients, partenaires et investisseurs.</p>
+            <div class="project-tech"><span class="project-tech-label">Outils</span><span>Canva Pro</span><span>PowerPoint</span></div>
+            <div class="project-foot">
+              <span class="project-status delivered">Livré</span>
+              <a href="#" class="project-btn" onclick="openProject(this); return false;"
+                data-title="Un aperçu de quelques pages du projet."
+                data-category="DESIGN GRAPHIQUE"
+                data-images="images/projet_digitaux/ppg/PPG_1.png,images/projet_digitaux/ppg/PPG_2.png,images/projet_digitaux/ppg/PPG_3.png,images/projet_digitaux/ppg/PPG_5.png,images/projet_digitaux/ppg/PPG_4.png">Voir les documents <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <a href="https://burger-ci.vercel.app" target="_blank" rel="noopener" class="project-thumb shot" aria-label="Akwaba Burger"><img src="images/projets/akwaba-burger.jpg" alt="Akwaba Burger" loading="lazy"></a>
+          <div class="project-body">
+            <span class="project-tag">Publicité animée</span>
+            <h3>Akwaba Burger</h3>
+            <p>Publicité animée de burgers, avec des couches en vue éclatée.</p>
+            <div class="project-foot">
+              <span class="project-status delivered">Livré</span>
+              <a href="https://burger-ci.vercel.app" target="_blank" rel="noopener" class="project-btn">Voir le projet <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <a href="https://sneakers-ci.vercel.app" target="_blank" rel="noopener" class="project-thumb shot" aria-label="ÉBURNÉ Sneakers"><img src="images/projets/eburne-sneakers.jpg" alt="ÉBURNÉ Sneakers" loading="lazy"></a>
+          <div class="project-body">
+            <span class="project-tag">Présentation 3D</span>
+            <h3>ÉBURNÉ Sneakers</h3>
+            <p>Présentation 3D de sneakers et boots, avec rotation et zoom cinématique.</p>
+            <div class="project-foot">
+              <span class="project-status delivered">Livré</span>
+              <a href="https://sneakers-ci.vercel.app" target="_blank" rel="noopener" class="project-btn">Voir le projet <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <a href="https://jus-ci.vercel.app/" target="_blank" rel="noopener" class="project-thumb shot" aria-label="LAGUNE — Jus pressés"><img src="images/projets/lagune-jus.jpg" alt="LAGUNE — Jus pressés" loading="lazy"></a>
+          <div class="project-body">
+            <span class="project-tag">Publicité animée</span>
+            <h3>LAGUNE — Jus pressés</h3>
+            <p>Publicité de jus pressés avec animation 3D et étiquettes personnalisées.</p>
+            <div class="project-foot">
+              <span class="project-status delivered">Livré</span>
+              <a href="https://jus-ci.vercel.app/" target="_blank" rel="noopener" class="project-btn">Voir le projet <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <a href="https://croissants-ci.vercel.app" target="_blank" rel="noopener" class="project-thumb shot" aria-label="FOURNÉE — Viennoiseries"><img src="images/projets/fournee-croissant.jpg" alt="FOURNÉE — Viennoiseries" loading="lazy"></a>
+          <div class="project-body">
+            <span class="project-tag">Spot animé</span>
+            <h3>FOURNÉE — Viennoiseries</h3>
+            <p>Spot animé de viennoiseries et pâtisseries, avec des couches qui s'assemblent.</p>
+            <div class="project-foot">
+              <span class="project-status delivered">Livré</span>
+              <a href="https://croissants-ci.vercel.app" target="_blank" rel="noopener" class="project-btn">Voir le projet <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <a href="https://poulet-braise.vercel.app" target="_blank" rel="noopener" class="project-thumb shot" aria-label="Poulet Braisé"><img src="images/projets/poulet-braise.jpg" alt="Poulet Braisé" loading="lazy"></a>
+          <div class="project-body">
+            <span class="project-tag">Spot publicitaire</span>
+            <h3>Poulet Braisé</h3>
+            <p>Spot publicitaire en 4 actes, de la préparation à l'assiette.</p>
+            <div class="project-foot">
+              <span class="project-status delivered">Livré</span>
+              <a href="https://poulet-braise.vercel.app" target="_blank" rel="noopener" class="project-btn">Voir le projet <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-thumb"><img src="images/abscence.png" alt="Logiciel de gestion des heures d&#x27;absence — Instituts et universités" loading="lazy"></div>
+          <div class="project-body">
+            <h3>Logiciel de gestion des heures d'absence — Instituts et universités</h3>
+            <p>Remplace les fichiers Excel des éducateurs : le logiciel calcule automatiquement les heures justifiées et non justifiées, les cumuls par étudiant et par filière, et génère les rapports PDF.</p>
+            <div class="project-tech"><span class="project-tech-label">Technologies</span><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQLite</span><span>Inno Setup</span></div>
+            <div class="project-foot">
+              <span class="project-status">Terminé</span>
+              
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-thumb"><img src="images/logiciel_auto.png" alt="Logiciel d&#x27;envoi d&#x27;email automatique" loading="lazy"></div>
           <div class="project-body">
             <h3>Logiciel d'envoi d'email automatique</h3>
-            <p>Un outil simple et professionnel qui automatise l'envoi des campagnes d'emails afin d'éviter les tâches répétitives et gagner du temps.</p><hr><br>
-            <u><h4>Technologies</h4></u><p>Python  • HTML  • CSS  • JavaScript  • SQLite</p>
-            <span class="project-status">Terminé</span>
+            <p>Un outil simple et professionnel qui automatise l'envoi des campagnes d'emails afin d'éviter les tâches répétitives et gagner du temps.</p>
+            <div class="project-tech"><span class="project-tech-label">Technologies</span><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQLite</span></div>
+            <div class="project-foot">
+              <span class="project-status">Terminé</span>
+              
+            </div>
           </div>
         </article>
-
-
         <article class="project-card reveal">
-          <div class="project-thumb"><img src="images/tech_logo.png" alt="site vitrine entreprise informatique"></div>
+          <div class="project-thumb"><img src="images/paie.PNG" alt="Calculateur de Paie CI" loading="lazy"></div>
           <div class="project-body">
-            <h3>Site vitrine — Prestation de services informatiques</h3>
-            <p>Un site vitrine pro responsive pour une Ets independant de prestation de services informatiques et digitaux.</p><hr><br>
-            <u><h4>Technologies</h4></u><p>JavaScript • HTML/CSS • Vercel• Lws</p>
-            <span class="project-status">Terminé</span>
+            <h3>Calculateur de Paie CI</h3>
+            <p>Logiciel de calcul de paie adapté aux entreprises ivoiriennes : salaires, CNPS, CMU, ITS et bulletins de paie générés automatiquement en PDF.</p>
+            <div class="project-tech"><span class="project-tech-label">Technologies</span><span>Python</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Google Sheets API</span><span>Inno Setup</span></div>
+            <div class="project-foot">
+              <span class="project-status">Terminé</span>
+              
+            </div>
           </div>
         </article>
-        <article class="project-card reveal">
-          <div class="project-thumb"><img src="images/logo_pressing.png" alt="site vitrine entreprise de pressing"></div>
-          <div class="project-body">
-            <h3>Site vitrine — Prestation de services pour pressing</h3>
-            <p>Un site vitrine pro & responsive réaliser pour une Ets  de pressing à Grand-Bassam.</p><hr><br>
-            <u><h4>Technologies</h4></u><p>JavaScript • HTML/CSS • Vercel</p>
-            <span class="project-status">Terminé</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-            <div class="project-thumb"><img src="images/PPG_logo.png" alt="compagny profil entreprise btp"></div>
-            <div class="project-body">
-              <h3>Compagny profil pour une entreprise immobilière</h3>
-              <p>Conception d'un Profile entreprise professionnel  haut standing de plus de 20 pages pour une entreprise dans le secteur immobilier PRO PERFORMANCE GROUP (PPG), destiné à présenter l'entreprise, son expertise, ses services et son positionnement auprès de ses clients, partenaires et investisseurs.</p><hr><br>
-              <u><h4>Outils</h4></u><p>Canvas pro • Powerpoint</p>
-              <u><h4>Objectifs</h4></u> <p>-Présenter clairement l'identité de l'entreprise</p> <p>-Valoriser ses services et son expertise</p> <p>-Renforcer son image professionnelle</p> <p>-Disposer d'un support de présentation destiné aux  investisseurs, clients et partenaires.</p>
-              <span class="project-status">Terminé</span>
-            </div>
-        </article>
-
-          <article class="project-card reveal">
-            <div class="project-thumb"><img src="images/business-dashboard.PNG" alt="Tableaux de bord PME"></div>
-            <div class="project-body">
-              <h3>Business Dashboard 📊</h3>
-              <p>Un tableau de bord professionnel qui permet aux entreprises,Particuliers, investisseurs et institutions de suivre leurs revenus, dépenses, bénéfices et performances en un seul endroit. Une solution idéale pour mieux piloter son activité et prendre de meilleures décisions.</p><hr><br>
-              <u><h4>Technologies</h4></u><p>JavaScript • HTML/CSS • python• Mysql• Flask• Vercel </p>
-              <span class="project-status">Terminé</span>
-            </div>
-        </article>
-
-        <article class="project-card reveal">
-            <div class="project-thumb"><img src="images/chatbot.PNG" alt="chatbot"></div>
-            <div class="project-body">
-              <h3>🤖 LELEON — Assistant IA</h3>
-              <p>Un chatbot IA capable de répondre aux questions des visiteurs, présenter mes services, collecter les demandes de devis et enregistrer automatiquement les prospects dans Google Sheets.</p><hr><br>
-              <u><h4>Technologies</h4></u><p>Python • Flask • Claude API • Google Sheets • JavaScript • HTML/CSS • Vercel • Render</p>
-              <span class="project-status">Terminé</span>
-            </div>
-        </article>
-
-
-        <article class="project-card reveal">
-            <div class="project-thumb"><img src="images/paie.PNG" alt="Calculateur"></div>
-            <div class="project-body">
-              <h3>Calculateur de Paie CI</h3>
-              <p>J'ai déveloper un logiciel professionnel de gestion et de calcul de paie adapté aux entreprise ivoiriennes.</p>
-              <p>Simplifiez la préparation de vos paies et réduisez les erreurs de calcul.</p>
-              <p>Le Calculateur de Paie CI permet aux entreprise de calculer rapidement les salaires, les retenues et les charges sociales, puis de générer automatiquement les bulletins de paie.</p><hr>
-              <b><u>⚙️ Fonctionnalités:</u></b>  <p>Calcul du salaire brut et du salaire net • Calcul automatique de la CNPS, CMU et ITS • Calcul des charges patronales • Génération des bulletins de paie en PDF • Historique des paies  • Export et téléchargement des bulletins • Interface simple et professionnelle • Fonctionnement sous Windows • Données de paie stockées de manière centralisée avec Google Sheets</p><hr><br>
-              <u><h4>Technologies</h4></u><p> Python · JavaScript · HTML · CSS · Google Sheets API  · Inno Setup </p>
-              <span class="project-status">Terminé</span>
-            </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJETS LIVRÉS -->
-  <section class="section section-alt">
-    <div class="container">
-      <div class="node-divider"><span class="dot"></span><div class="line"></div></div>
-      <div class="section-head reveal">
-        <span class="eyebrow">02 — Projets livrés</span>
-        <h2>Projet livrés à mes clients</h2>
-        <p>Ces projets ont été livrés et sont utilisés par leurs propriétaires.</p>
-      </div>
-
-      <div class="ledger reveal">
-
-            <div class="ledger-row">
-              <span class="ledger-index">01</span>
-              <div>
-                <div class="ledger-name">Akwaba Burger : Publicité animée de burgers, couches en vue éclatée</div>
-              <a href="https://burger-ci.vercel.app" target="_blank" class="project-btn">🌐Voir le projet</a>
-              </div>
-              <span class="ledger-badge">✔ Livré</span>
-            </div>
-
-            <div class="ledger-row">
-              <span class="ledger-index">02</span>
-              <div>
-                <div class="ledger-name">ÉBURNÉ Sneakers : Présentation 3D de sneakers et boots, rotation et zoom cinématique</div>
-              <a href="https://sneakers-ci.vercel.app" target="_blank" class="project-btn">🌐Voir le projet</a>
-              </div>
-              <span class="ledger-badge">✔ Livré</span>
-            </div>
-
-            <div class="ledger-row">
-              <span class="ledger-index">03</span>
-              <div>
-                <div class="ledger-name">LAGUNE : Publicité de jus pressés avec animation 3D et étiquettes personnalisées</div>
-              <a href="https://jus-ci.vercel.app/" target="_blank" class="project-btn">🌐Voir le projet</a>
-              </div>
-              <span class="ledger-badge">✔ Livré</span>
-            </div>
-
-            <div class="ledger-row">
-              <span class="ledger-index">04</span>
-              <div>
-                <div class="ledger-name">FOURNÉE : Spot animé de viennoiseries et pâtisseries, couches qui s'assemblent</div>
-              <a href="https://croissants-ci.vercel.app" target="_blank" class="project-btn">🌐Voir le projet</a>
-              </div>
-              <span class="ledger-badge">✔ Livré</span>
-            </div>
-
-
-            <div class="ledger-row">
-              <span class="ledger-index">05</span>
-              <div>
-                <div class="ledger-name">Poulet Braisé : Spot publicitaire en 4 actes, de la préparation à l'assiette</div>
-              <a href="https://poulet-braise.vercel.app" target="_blank" class="project-btn">🌐Voir le projet</a>
-              </div>
-              <span class="ledger-badge">✔ Livré</span>
-            </div>
-
-      
-
-            <div class="ledger-row">
-              <span class="ledger-index">06</span>
-              <div>
-                <div class="ledger-name">Site vitrine — Prestation de services informatiques</div>
-              <a href="https://solution-tech.site" target="_blank" class="project-btn">🌐Voir le projet</a>
-              </div>
-              <span class="ledger-badge">✔ Livré</span>
-            </div>
-
-            <div class="ledger-row">
-              <span class="ledger-index">07</span>
-              <div>
-                <div class="ledger-name">Site vitrine — Prestation de services pour pressing</div>
-              <a href="https://shalom-services.vercel.app/" target="_blank" class="project-btn">🌐Voir le projet</a>
-              </div>
-              <span class="ledger-badge">✔ Livré</span>
-            </div>
-
-            <div class="ledger-row">
-              <span class="ledger-index">08</span>
-              <div>
-                <div class="ledger-name"> Assistant conversationnel intelligent pour automatiser la relation client</div>
-              <a href="https://chat-bot-leleon.vercel.app/" target="_blank" class="project-btn">🌐Voir la demo du chatbot</a>
-              </div>
-              <span class="ledger-badge">✔ Livré</span>
-            </div>
-
-            <div class="ledger-row">
-              <span class="ledger-index">09</span>
-              <div>
-                <div class="ledger-name">Business Dashboard- gestion financière</div>
-              <a href="https://businessse-dashboard.vercel.app/demo/business-dashboard" target="_blank" class="project-btn">🌐Voir la demo du projet</a>
-              </div>
-              <span class="ledger-badge">✔ Livré</span>
-            </div>
-
-            <div class="ledger-row">
-              <span class="ledger-index">10</span>
-
-              <div>
-                <div class="ledger-name">
-                  Company Profile — Ets PRO PERFORMANCE GROUP (PPG)
-                </div>
-
-                <a href="#"
-                  class="project-btn"
-                  onclick="openProject(this); return false;"
-                  data-title="Un aperçu de quelques pages du projet 😉."
-                  data-category="DESIGN GRAPHIQUE"
-                  data-images="images/projet_digitaux/ppg/PPG_1.png,images/projet_digitaux/ppg/PPG_2.png,images/projet_digitaux/ppg/PPG_3.png,images/projet_digitaux/ppg/PPG_5.png,images/projet_digitaux/ppg/PPG_4.png">
-                  📖 Voir le projet
-                </a>
-              </div>
-
-  <span class="ledger-badge">✔ Livré</span>
-</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- STATS -->
-  <section class="section">
-    <div class="container">
-      <div class="node-divider"><span class="dot"></span><div class="line"></div></div>
-      <div class="section-head reveal">
-        <span class="eyebrow">03 — En chiffres</span>
-        <h2>Statistiques</h2>
-      </div>
- 
-      <div class="stats-band reveal">
-        <div class="stat">
-          <div class="num" data-count="10">0</div>
-          <div class="label">Projets construit</div>
-        </div>
-
-        <div class="stat plain">
-          <div class="num" data-count="6">0</div>
-          <div class="label">Projets livrés</div>
-        </div>
-
-        <div class="stat percent">
-          <div class="num" data-count="100">0</div>
-          <div class="label">Clients satisfaits</div>
-        </div>
-
-        <div class="stat plain">
-          <div class="num" data-count="2">0</div>
-          <div class="label">Domaines d'expertise</div>
-        </div>
 
       </div>
     </div>
@@ -300,7 +233,7 @@
 
 <footer class="footer">
   <div class="container">
-    <a href="index.html" class="footer-logo"><img src="images/logo.png" alt="Leon Dev"></a>
+    <a href="index.html" class="footer-logo"><img src="images/logo-leon.png" alt="LEON"></a>
     <p>© 2026 LeLeon</p>
   </div>
 </footer>
@@ -336,7 +269,7 @@
         </div>
 
         <div class="project-modal-footer">
-          <span>Aperçu du projet...</span>
+          <span>Aperçu du projet</span>
         </div>
 
       </div>
